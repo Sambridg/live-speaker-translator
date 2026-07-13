@@ -1,0 +1,7 @@
+{
+  "LIVE_TRANSLATOR_BWS_EXE": "C:\\path\\to\\bws.exe",
+  "LIVE_TRANSLATOR_BWS_TOKEN_FILE": "C:\\secure\\path\\bws-access-token.txt",
+  "LIVE_TRANSLATOR_BWS_PROJECT_FILE": "C:\\secure\\path\\bws-project-id.txt",
+  "LIVE_TRANSLATOR_BWS_PROJECT_ID": "",
+  "LIVE_TRANSLATOR_BWS_SECRET_KEY": "OPENAI_API_KEY"
+}
